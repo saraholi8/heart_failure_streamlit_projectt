@@ -139,6 +139,12 @@ Les prédictions fournies par l’application **ne doivent en aucun cas être ut
 
 ---
 
+🌐 Déploiement
+Application déployée sur Streamlit Cloud : https://heart-failure-project.streamlit.app/
+
+
 ## 👩‍💻 Autrice
 
-Projet réalisé dans le cadre d’un parcours en **Intelligence Artificielle & Management**, axé sur l’éthique, la détection de biais et la prise de décision automatisée.
+Projet réalisé dans le cadre d’un parcours en **Intelligence Artificielle & Management**, axé sur l’éthique, la détection de biais et la prise de décision automatisée, par Sarah OUALI.
+
+
